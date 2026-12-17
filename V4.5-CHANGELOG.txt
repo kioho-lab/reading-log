@@ -1,0 +1,6 @@
+GrowLog V4.5 — 2026-12-17
+기준: 로컬 보관 V4.4 Cloudflare. V4.4에 EBB 450권 및 ORT 375권 자체 목록 검색이 이미 구현되어 있었음.
+변경: 독서/집중듣기 검색 결과에 자체 목록 출처(EBB 시리즈·색상 또는 ORT)를 표시. 버전 및 서비스워커 캐시 갱신. 목록 검색 우선순위 유지.
+유지: 기존 카탈로그 원본, Firebase 인증/저장/기록, Cloudflare AI V1.1 및 검색 Worker 설정, 디자인, 바코드, 통계, 듣기 기능. 표지 데이터는 추가하지 않음.
+설치: ZIP 압축 해제 후 app.js, index.html, sw.js, growlog-catalog.json 4개를 GitHub reading-log 저장소 main 루트에 덮어쓰기 및 커밋. 배포 후 새로고침. 기존 Worker는 수정 불필요. 복구 시 기존 V4.4 파일로 되돌리기.
+검증: Node 문법 검사 app.js/sw.js 통과. 자체 검색 11개 assert 통과(825개/고유 ID/EBB450/ORT375/Fruit Trees 8쪽 및 출처/동명 Cinderella/타 출판사 제외/문장부호/미등록 제목). 카탈로그 SHA256 기존과 동일. 실서버 배포 및 실제 스마트폰 화면, Firebase 회귀 테스트 미실시. 목록 원본 전수 검증 및 아시아판 일치 여부 미확정.
