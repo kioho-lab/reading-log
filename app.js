@@ -258,7 +258,9 @@ function cancelEntry(id){if(saving||listenSaving){if(id==='readModal')message('ì
 
 for(const id of ['readModal','listenModal']){const d=$(id);d.querySelector('.modalClose').onclick=()=>cancelEntry(id);d.addEventListener('cancel',ev=>{ev.preventDefault();cancelEntry(id)});d.addEventListener('close',()=>{if(!$('readModal').open&&!$('listenModal').open)document.documentElement.style.overflow=''})}
 $('manualISBN').onclick=()=>{if(!selected||navClosing||looking||saving||busyScan||listenSaving||listenBusy)return;reset();openEntry('readModal');if($('readModal').open)$('readAIFile').click()};
+$('manualBook').onclick=()=>{if(!selected||navClosing||looking||saving||busyScan||listenSaving||listenBusy)return;reset();openEntry('readModal')};
 $('listenManualISBN').onclick=()=>{if(!selected||navClosing||activityMode!=='focus'||listenBusy||busyScan||looking||saving||listenSaving)return;resetListeningForm();openEntry('listenModal');if($('listenModal').open)$('focusAIFile').click()};
+$('listenManualBook').onclick=()=>{if(!selected||navClosing||activityMode!=='focus'||listenBusy||busyScan||looking||saving||listenSaving)return;resetListeningForm();openEntry('listenModal')};
 $('videoSearchTop').onclick=()=>{if(!listenBusy){resetListeningForm();openEntry('listenModal','videoQuery')}};
 $('cancel').onclick=()=>cancelEntry('readModal');$('listenCancel').onclick=()=>cancelEntry('listenModal');
 
